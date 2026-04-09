@@ -1,42 +1,36 @@
-# Claude Code + GitHub Tutorial
+# Kusena12 — Entrepreneur & AI Builder
 
-A hands-on tutorial for using **Claude Code** — Anthropic's AI-powered coding assistant — together with **GitHub** to supercharge your development workflow.
+Personal brand landing page and Claude Code + GitHub tutorial.
 
-## Who This Tutorial Is For
+## Live Site
 
-- Developers new to AI-assisted coding
-- Teams looking to integrate Claude Code into their GitHub workflow
-- Anyone curious about how Claude Code can help with pull requests, code reviews, and day-to-day development
+Open `index.html` in your browser, or deploy via [GitHub Pages](https://pages.github.com/).
 
-## Table of Contents
+To enable GitHub Pages:
+1. Go to **Settings** > **Pages** in this repo
+2. Set source to **Deploy from a branch**
+3. Select **main** branch, root `/`
+4. Your site will be live at `https://kusena12.github.io/kusena12/`
 
-1. [Getting Started with Claude Code](docs/01-getting-started.md) — Installation, setup, and your first interaction
-2. [Claude Code with GitHub Workflows](docs/02-github-workflows.md) — PRs, issues, code reviews, and CI/CD
-3. [Commands and Features Reference](docs/03-commands-and-features.md) — Key commands, slash commands, and tool usage
-4. [Best Practices and Tips](docs/04-best-practices.md) — Prompting strategies, project setup, and team workflows
+## What's Inside
 
-## Quick Start
+### Landing Page
+- `index.html` — Personal brand landing page
+- `assets/style.css` — Clean, professional stylesheet (fully responsive)
 
-```bash
-# Install Claude Code
-npm install -g @anthropic-ai/claude-code
+### Claude Code + GitHub Tutorial
+A 4-part hands-on guide:
 
-# Navigate to your project
-cd your-project
+1. [Getting Started](docs/01-getting-started.md) — Installation, setup, and your first interaction
+2. [GitHub Workflows](docs/02-github-workflows.md) — PRs, issues, code reviews, and CI/CD
+3. [Commands & Features](docs/03-commands-and-features.md) — Key commands, slash commands, and tools
+4. [Best Practices](docs/04-best-practices.md) — Prompting strategies, project setup, and tips
 
-# Launch Claude Code
-claude
-```
-
-Then ask Claude to help you with anything — writing code, fixing bugs, creating PRs, and more.
-
-## Prerequisites
-
-- **Node.js** 18 or later
-- A **GitHub** account
-- An **Anthropic API key** (or a Claude Pro/Team/Enterprise subscription)
-- Basic familiarity with the terminal and Git
+### Project Config
+- `CLAUDE.md` — Project conventions for Claude Code sessions
+- `CONTRIBUTING.md` — Contributor guide
+- `scripts/check-links.sh` — Validates internal Markdown links
 
 ## License
 
-This tutorial is open source and available under the [MIT License](LICENSE).
+Open source under the [MIT License](LICENSE).
