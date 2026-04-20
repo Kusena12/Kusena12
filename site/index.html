@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Salvita — natural wellness products crafted for everyday vitality." />
+  <title>Salvita — Wellness, Naturally</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#" class="logo" aria-label="Salvita home">
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+          <path d="M16 3c4 5 7 9 7 14a7 7 0 1 1-14 0c0-5 3-9 7-14z" fill="currentColor"/>
+        </svg>
+        <span>Salvita</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="#products">Products</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#testimonials">Stories</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="#contact" class="btn btn-primary">Shop now</a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Wellness, naturally</p>
+          <h1>Small rituals.<br/><span class="accent">Lasting vitality.</span></h1>
+          <p class="lead">
+            Salvita crafts plant-powered wellness essentials that fit into the
+            moments that matter — morning, midday, and everything between.
+          </p>
+          <div class="hero-ctas">
+            <a href="#products" class="btn btn-primary">Explore the range</a>
+            <a href="#about" class="btn btn-ghost">Our story</a>
+          </div>
+          <ul class="trust">
+            <li>Organic · Certified</li>
+            <li>Cruelty-free</li>
+            <li>Carbon-neutral shipping</li>
+          </ul>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="blob blob-1"></div>
+          <div class="blob blob-2"></div>
+          <div class="leaf">
+            <svg viewBox="0 0 200 200" width="100%" height="100%">
+              <path d="M100 10c50 30 80 70 80 110a80 80 0 1 1-160 0c0-40 30-80 80-110z" fill="#3d6b50"/>
+              <path d="M100 30v150M100 60c-20 10-35 30-40 60M100 90c20 10 35 30 40 60" stroke="#dff0e2" stroke-width="3" fill="none" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="container features-grid">
+        <article class="feature">
+          <div class="icon"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M12 2l3 6 6 1-4.5 4 1 6-5.5-3-5.5 3 1-6L3 9l6-1z" fill="currentColor"/></svg></div>
+          <h3>Clean ingredients</h3>
+          <p>Sourced from regenerative farms. No fillers, no synthetics, no shortcuts.</p>
+        </article>
+        <article class="feature">
+          <div class="icon"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M12 21s-7-4.5-9.5-10A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 5C19 16.5 12 21 12 21z" fill="currentColor"/></svg></div>
+          <h3>Made with care</h3>
+          <p>Small-batch blends, tested by a team of herbalists and nutritionists.</p>
+        </article>
+        <article class="feature">
+          <div class="icon"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M4 12h16M12 4v16" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg></div>
+          <h3>Designed for daily</h3>
+          <p>Formulas that slot into your routine — morning brew, evening ritual.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="products" class="products">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">The collection</p>
+          <h2>Everyday essentials</h2>
+          <p class="lead">Four plant-powered companions for the way you already live.</p>
+        </header>
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-image" data-hue="1"></div>
+            <h3>Morning Tonic</h3>
+            <p>Adaptogenic blend with ashwagandha, reishi, and lemon balm.</p>
+            <div class="product-footer">
+              <span class="price">$28</span>
+              <button class="btn btn-small">Add</button>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image" data-hue="2"></div>
+            <h3>Calm Drops</h3>
+            <p>Full-spectrum botanicals to ease the edges of a busy day.</p>
+            <div class="product-footer">
+              <span class="price">$34</span>
+              <button class="btn btn-small">Add</button>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image" data-hue="3"></div>
+            <h3>Glow Elixir</h3>
+            <p>Antioxidant-rich ritual for radiant, well-hydrated skin.</p>
+            <div class="product-footer">
+              <span class="price">$42</span>
+              <button class="btn btn-small">Add</button>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image" data-hue="4"></div>
+            <h3>Rest Tea</h3>
+            <p>Chamomile, passionflower, and lavender for deep-sleep nights.</p>
+            <div class="product-footer">
+              <span class="price">$22</span>
+              <button class="btn btn-small">Add</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="container about-grid">
+        <div class="about-visual" aria-hidden="true">
+          <div class="circle"></div>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">Our story</p>
+          <h2>Rooted in tradition,<br/>made for modern life.</h2>
+          <p>
+            Salvita began in a small kitchen with a single question: what if
+            wellness felt less like a checklist and more like coming home? We
+            work with farmers, herbalists, and families whose knowledge shapes
+            every blend we pour.
+          </p>
+          <p>
+            Every bottle supports regenerative agriculture and the communities
+            that steward it. Wellness, for all of us.
+          </p>
+          <a href="#contact" class="btn btn-ghost">Read more →</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+      <div class="container">
+        <header class="section-head center">
+          <p class="eyebrow">Loved by</p>
+          <h2>Real people, real rituals</h2>
+        </header>
+        <div class="testimonial-grid">
+          <blockquote class="quote">
+            <p>“The Morning Tonic is the first thing I reach for. My afternoons stopped crashing.”</p>
+            <cite>— Amara, Cape Town</cite>
+          </blockquote>
+          <blockquote class="quote">
+            <p>“Calm Drops made me rethink what a ‘wellness’ product could be. Honest and effective.”</p>
+            <cite>— Jordan, Toronto</cite>
+          </blockquote>
+          <blockquote class="quote">
+            <p>“Rest Tea is the only thing that quiets my head after a long day. I’m a lifer.”</p>
+            <cite>— Priya, Lisbon</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="cta">
+      <div class="container cta-inner">
+        <h2>Join the ritual.</h2>
+        <p>Early access to new blends, seasonal guides, and 10% off your first order.</p>
+        <form class="signup" novalidate>
+          <label for="email" class="visually-hidden">Email address</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+        <p class="form-note" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#" class="logo">
+          <svg viewBox="0 0 32 32" width="24" height="24" aria-hidden="true">
+            <path d="M16 3c4 5 7 9 7 14a7 7 0 1 1-14 0c0-5 3-9 7-14z" fill="currentColor"/>
+          </svg>
+          <span>Salvita</span>
+        </a>
+        <p class="muted">Wellness, naturally.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul><li><a href="#products">All products</a></li><li><a href="#products">Bundles</a></li><li><a href="#products">Gifts</a></li></ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul><li><a href="#about">About</a></li><li><a href="#testimonials">Reviews</a></li><li><a href="#contact">Contact</a></li></ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul><li><a href="#">Instagram</a></li><li><a href="#">Newsletter</a></li></ul>
+      </div>
+    </div>
+    <div class="container copyright">
+      <p>&copy; <span id="year"></span> Salvita. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
